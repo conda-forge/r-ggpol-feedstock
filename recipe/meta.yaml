@@ -3,7 +3,7 @@
 
 package:
   name: r-ggpol
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 35684f5be49148e584269d63e5cc34cc46b6c16e9e90ca435952cecaa711b987
 
 build:
-  number: 4
+  number: 5
   noarch: generic
 
   rpaths:
